@@ -1,0 +1,21 @@
+{
+  "card_product": "Generic Cashback 1.5%",
+  "version": "1.0.0",
+  "currency": "points",
+  "base_value_per_point_in_inr": 0.25,
+  "base_earn_rate_percent": 1.5,
+  "category_multipliers": {},
+  "monthly_caps": {},
+  "exclusions": [
+    "wallet loads",
+    "rent via wallet"
+  ],
+  "milestones": [
+    {
+      "name": "Annual Fee Waiver",
+      "threshold_inr": 120000,
+      "benefit_inr": 1000
+    }
+  ],
+  "cycle_day": 1
+}

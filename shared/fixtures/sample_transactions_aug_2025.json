@@ -1,0 +1,47 @@
+[
+  {
+    "id": "t1",
+    "date": "2025-08-05",
+    "merchant_raw": "BigBasket",
+    "mcc": "5411",
+    "category": "groceries",
+    "amount_inr": 3200,
+    "card_id": "cardA"
+  },
+  {
+    "id": "t2",
+    "date": "2025-08-08",
+    "merchant_raw": "Zomato Order",
+    "mcc": "5812",
+    "category": "dining",
+    "amount_inr": 1200,
+    "card_id": "cardB"
+  },
+  {
+    "id": "t3",
+    "date": "2025-08-11",
+    "merchant_raw": "HPCL Fuel",
+    "mcc": "5541",
+    "category": "fuel",
+    "amount_inr": 2500,
+    "card_id": "cardA"
+  },
+  {
+    "id": "t4",
+    "date": "2025-08-21",
+    "merchant_raw": "Amazon",
+    "mcc": "5311",
+    "category": "shopping",
+    "amount_inr": 4500,
+    "card_id": "cardB"
+  },
+  {
+    "id": "t5",
+    "date": "2025-08-28",
+    "merchant_raw": "Croma",
+    "mcc": "5732",
+    "category": "electronics",
+    "amount_inr": 10000,
+    "card_id": "cardA"
+  }
+]

@@ -1,0 +1,17 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Next.js
+.next/
+out/
+
+# TS builds
+dist/
+
+# Local data & env
+backend/data/
+frontend/.env.local
+.env
+.DS_Store

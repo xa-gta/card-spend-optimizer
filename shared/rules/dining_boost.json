@@ -1,0 +1,21 @@
+{
+  "card_product": "Dining Boost 5% up to ₹5k/mo",
+  "version": "1.0.0",
+  "currency": "cashback",
+  "base_value_per_point_in_inr": null,
+  "base_earn_rate_percent": 1.0,
+  "category_multipliers": {
+    "dining": 5.0
+  },
+  "monthly_caps": {
+    "dining": {
+      "cap_inr": 5000,
+      "cap_benefit_inr": 250
+    }
+  },
+  "exclusions": [
+    "wallet loads"
+  ],
+  "milestones": [],
+  "cycle_day": 1
+}

@@ -1,0 +1,1 @@
+# Card Spend Optimizer v2\n\nQuick start in two terminals: backend then frontend.\n
