@@ -1,0 +1,11 @@
+{
+  "name": "card-spend-optimizer",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "dev-all": "concurrently -n BACK,FRONT -c green,cyan \"npm run -w backend dev\" \"npm run -w frontend dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -7,7 +7,7 @@ yarn-error.log*
 .next/
 out/
 
-# TS builds
+# TypeScript builds
 dist/
 
 # Local data & env
